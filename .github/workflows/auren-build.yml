@@ -34,7 +34,7 @@ jobs:
       - name: Install Android SDK and NDK
         run: |
           yes | sdkmanager --licenses
-          sdkmanager "platforms;android-37" "build-tools;37.0.0" "ndk;27.3.13750724"
+          sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;27.3.13750724"
 
       - name: Download Minecraft Java Runtime
         uses: dawidd6/action-download-artifact@v9

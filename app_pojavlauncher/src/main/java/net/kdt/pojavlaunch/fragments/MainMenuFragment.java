@@ -62,7 +62,7 @@ public class MainMenuFragment extends Fragment {
         mVersionSpinner = view.findViewById(R.id.mc_version_spinner);
 
         mNewsButton.setOnClickListener(v -> {
-            String version = net.kdt.pojavlaunch.BuildConfig.VERSION_NAME;
+            String version = "AUREN-LAUNCHER_1.0";
             new AlertDialog.Builder(requireContext())
                     .setTitle("AUREN LAUNCHER")
                     .setMessage("JAVA EDITION\n\nUn launcher Android dedicato a Minecraft Java.\n\nVersione: " + version + "\n\nDeveloped by AUREN.")
